@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lorrayne Bernardes Bolos — Confeitaria artesanal em Uberlândia</title>
+<meta name="description" content="Bolos personalizados e cupcakes de chantilly feitos sob encomenda em Uberlândia/MG. Projeto conceito.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f0e8;--bg2:#fdfaf5;--ink:#33231d;--mut:#7a6a60;--rose:#c25b76;--rose2:#a03d5c;--gold:#c9a15a;--line:rgba(51,35,29,.14);--card:#fffdf9}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.serif{font-family:'Fraunces',serif}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+.ribbon{background:var(--ink);color:#f2e6da;text-align:center;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:9px 14px}
+.ribbon b{color:var(--gold)}
+nav{position:sticky;top:0;z-index:50;background:rgba(247,240,232,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.brand{font-family:'Fraunces',serif;font-weight:700;font-size:21px;letter-spacing:-.01em}
+.brand em{font-style:italic;color:var(--rose)}
+.nl{display:flex;gap:26px;font-size:14px;font-weight:500;color:#5d4f47}
+.nl a{border-bottom:1px solid transparent;padding-bottom:2px;transition:.25s}
+.nl a:hover{color:var(--rose2);border-color:var(--rose)}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--rose);color:#fff;padding:13px 24px;border-radius:999px;font-weight:600;font-size:15px;box-shadow:0 10px 26px rgba(194,91,118,.35);transition:.25s}
+.btn:hover{background:var(--rose2);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);box-shadow:none}
+.btn.ghost:hover{background:var(--ink);color:var(--bg2)}
+.hero{padding:76px 0 60px;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.kick{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--rose2)}
+.kick:before{content:"";width:26px;height:1.5px;background:var(--rose)}
+h1{font-family:'Fraunces',serif;font-weight:700;font-size:clamp(40px,5.4vw,68px);line-height:1.02;letter-spacing:-.02em;margin:20px 0 18px}
+h1 em{font-style:italic;color:var(--rose)}
+.lead{color:var(--mut);font-size:18px;line-height:1.6;max-width:480px}
+.hcta{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap;align-items:center}
+.hstats{display:flex;gap:34px;margin-top:40px}
+.hstat b{display:block;font-family:'Fraunces',serif;font-size:30px;font-weight:700}
+.hstat span{font-size:13px;color:var(--mut)}
+.himg{position:relative}
+.himg .arch{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:280px 280px 26px 26px;border:1px solid var(--line);box-shadow:0 30px 70px rgba(51,35,29,.18)}
+.fcard{position:absolute;background:rgba(255,253,249,.92);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:16px;padding:12px 16px;font-size:13.5px;font-weight:600;box-shadow:0 14px 34px rgba(51,35,29,.14);display:flex;align-items:center;gap:9px}
+.fcard i{width:26px;height:26px;border-radius:9px;background:rgba(194,91,118,.14);display:grid;place-items:center;font-style:normal}
+.fc1{left:-26px;top:22%}.fc2{right:-18px;bottom:14%}
+.mq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;overflow:hidden;background:var(--bg2)}
+.mq .tr{display:flex;gap:44px;width:max-content;animation:mq 26s linear infinite}
+.mq span{font-family:'Fraunces',serif;font-style:italic;font-weight:600;font-size:21px;white-space:nowrap;display:flex;align-items:center;gap:44px;color:#4a382f}
+.mq span:after{content:"✦";color:var(--rose);font-size:14px}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:92px 0}
+.shead{text-align:center;max-width:640px;margin:0 auto 54px}
+.shead .kick{justify-content:center}
+.shead .kick:after{content:"";width:26px;height:1.5px;background:var(--rose)}
+h2{font-family:'Fraunces',serif;font-weight:700;font-size:clamp(32px,4.2vw,52px);letter-spacing:-.02em;line-height:1.05;margin:16px 0 14px}
+h2 em{font-style:italic;color:var(--rose)}
+.shead p{color:var(--mut);font-size:16.5px;line-height:1.6}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.g{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:3/4;border:1px solid var(--line);background:#e8ddd2}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.g:hover img{transform:scale(1.06)}
+.g .tag{position:absolute;left:12px;bottom:12px;background:rgba(253,250,245,.92);backdrop-filter:blur(6px);border-radius:999px;padding:7px 14px;font-size:12.5px;font-weight:600}
+.g.tall{grid-row:span 2;aspect-ratio:auto}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px 24px;position:relative}
+.step .n{font-family:'Fraunces',serif;font-style:italic;font-size:44px;color:var(--rose);line-height:1}
+.step h3{font-size:18px;font-weight:700;margin:14px 0 8px}
+.step p{color:var(--mut);font-size:14.5px;line-height:1.6}
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.about img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:26px;border:1px solid var(--line);box-shadow:0 26px 60px rgba(51,35,29,.15)}
+.about p{color:var(--mut);font-size:16.5px;line-height:1.7;margin-top:16px}
+.about .pts{margin-top:26px;display:grid;gap:12px}
+.about .pt{display:flex;gap:12px;align-items:flex-start;font-size:15px;font-weight:500}
+.about .pt:before{content:"✦";color:var(--rose);flex:none}
+.cta{background:var(--ink);color:#f4e9de;border-radius:32px;padding:86px 30px;text-align:center;position:relative;overflow:hidden}
+.cta h2{color:#fdf8f1}
+.cta h2 em{color:var(--gold)}
+.cta p{color:#c9b7a8;max-width:480px;margin:0 auto 34px;line-height:1.6}
+.cta .btn{background:var(--rose);font-size:16px;padding:16px 32px}
+.cta .kick{color:var(--gold)}
+.cta .kick:before,.cta .kick:after{background:var(--gold)}
+.cta .ring{position:absolute;border:1px solid rgba(201,161,90,.22);border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none}
+.mock{background:var(--card);border:1px dashed rgba(51,35,29,.3);border-radius:20px;padding:24px;display:flex;gap:16px;align-items:center;max-width:640px;margin:26px auto 0}
+.mock .waic{flex:none;width:52px;height:52px;border-radius:50%;background:#25d366;display:grid;place-items:center}
+.mock .waic svg{width:28px;height:28px;fill:#fff}
+.mock .mtxt{text-align:left}
+.mock .mtxt b{display:block;font-size:15px;margin-bottom:3px;color:var(--ink)}
+.mock .mtxt span{font-size:13.5px;color:var(--mut);line-height:1.5}
+footer{margin-top:80px;border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:13.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.note{margin-top:14px;width:100%;font-size:12.5px;color:#9a8a7d;line-height:1.6}
+.note b{color:#7a6a60}
+@media(max-width:980px){.hero{grid-template-columns:1fr;gap:40px}.himg{max-width:520px;margin:0 auto}.gal{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr;gap:34px}.about img{max-width:480px;margin:0 auto}}
+@media(max-width:640px){.nl{display:none}.hero{padding-top:52px}.hstats{gap:22px;flex-wrap:wrap}.gal{grid-template-columns:1fr 1fr;gap:12px}.steps{grid-template-columns:1fr}.fc1{left:-6px}.fc2{right:-6px}section{padding:64px 0}.cta{padding:64px 20px;border-radius:24px}}
+</style>
+</head>
+<body>
+<div class="ribbon">Projeto <b>conceito</b> — amostra de design, não é um site encomendado</div>
+<nav><div class="wrap">
+  <a class="brand" href="#top">Lorrayne <em>Bernardes</em> Bolos</a>
+  <div class="nl"><a href="#ocasioes">Ocasiões</a><a href="#como">Como funciona</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div>
+  <a class="btn" href="#contato">Pedir orçamento</a>
+</div></nav>
+<main id="top">
+<header class="hero wrap">
+  <div>
+    <div class="kick">Confeitaria artesanal · Uberlândia/MG</div>
+    <h1>Bolos personalizados &amp; <em>cupcakes de chantilly</em></h1>
+    <p class="lead">Feitos à mão, sob encomenda, para aniversários, casamentos e todos os momentos que pedem um bolo à altura.</p>
+    <div class="hcta"><a class="btn" href="#contato">Pedir orçamento</a><a class="btn ghost" href="#ocasioes">Ver a galeria</a></div>
+    <div class="hstats">
+      <div class="hstat"><b>100%</b><span>artesanal</span></div>
+      <div class="hstat"><b>Sob</b><span>encomenda</span></div>
+      <div class="hstat"><b>UDI</b><span>Uberlândia/MG</span></div>
+    </div>
+  </div>
+  <div class="himg">
+    <img class="arch" src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=900&auto=format&fit=crop" alt="Bolo rosa com drip e casquinha, foto ilustrativa">
+    <div class="fcard fc1"><i>✦</i>Bolos temáticos</div>
+    <div class="fcard fc2"><i>✦</i>Chantilly cremoso</div>
+  </div>
+</header>
+<div class="mq"><div class="tr">
+  <span>Aniversário</span><span>Casamento</span><span>Cupcakes</span><span>Chantilly</span><span>Bolos temáticos</span><span>Sob encomenda</span>
+  <span>Aniversário</span><span>Casamento</span><span>Cupcakes</span><span>Chantilly</span><span>Bolos temáticos</span><span>Sob encomenda</span>
+</div></div>
+<section id="ocasioes"><div class="wrap">
+  <div class="shead"><div class="kick">Galeria</div><h2>Um bolo pra <em>cada ocasião</em></h2><p>Da festa de aniversário ao casamento, cada encomenda é desenhada com você: tema, cores e sabor.</p></div>
+  <div class="gal">
+    <div class="g tall"><img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?q=80&w=700&auto=format&fit=crop" alt="Bolo de casamento com frutas vermelhas, foto ilustrativa" loading="lazy"><span class="tag">Casamento</span></div>
+    <div class="g"><img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=700&auto=format&fit=crop" alt="Bolo colorido de aniversário, foto ilustrativa" loading="lazy"><span class="tag">Aniversário</span></div>
+    <div class="g"><img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?q=80&w=700&auto=format&fit=crop" alt="Cupcakes rosé, foto ilustrativa" loading="lazy"><span class="tag">Cupcakes</span></div>
+    <div class="g tall"><img src="https://images.unsplash.com/photo-1602351447937-745cb720612f?q=80&w=700&auto=format&fit=crop" alt="Bolo de chocolate com drip, foto ilustrativa" loading="lazy"><span class="tag">Chocolate</span></div>
+    <div class="g"><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?q=80&w=700&auto=format&fit=crop" alt="Cupcakes em tons pastel, foto ilustrativa" loading="lazy"><span class="tag">Cupcakes</span></div>
+    <div class="g"><img src="https://images.unsplash.com/photo-1587668178277-295251f900ce?q=80&w=700&auto=format&fit=crop" alt="Cupcake de chocolate com chantilly, foto ilustrativa" loading="lazy"><span class="tag">Chantilly</span></div>
+    <div class="g"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=700&auto=format&fit=crop" alt="Bolo de chocolate decorado, foto ilustrativa" loading="lazy"><span class="tag">Aniversário</span></div>
+    <div class="g"><img src="https://images.unsplash.com/photo-1626803775151-61d756612f97?q=80&w=700&auto=format&fit=crop" alt="Bolo de chocolate visto de cima, foto ilustrativa" loading="lazy"><span class="tag">Temáticos</span></div>
+  </div>
+</div></section>
+<section id="como" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+  <div class="shead"><div class="kick">Como funciona</div><h2>Do pedido ao <em>primeiro pedaço</em></h2></div>
+  <div class="steps">
+    <div class="step"><div class="n">01</div><h3>Conte a ocasião</h3><p>Aniversário, casamento, batizado ou aquele café especial. Toda festa começa com uma boa história.</p></div>
+    <div class="step"><div class="n">02</div><h3>Escolha tema e sabor</h3><p>Você escolhe as cores, o tema e o recheio. O desenho do bolo é montado do seu jeito.</p></div>
+    <div class="step"><div class="n">03</div><h3>Receba o orçamento</h3><p>O orçamento chega pelo WhatsApp, sem compromisso e com todos os detalhes combinados.</p></div>
+    <div class="step"><div class="n">04</div><h3>Feito à mão pra você</h3><p>Cada bolo sai do forno e da bancada direto pra sua comemoração, fresco e personalizado.</p></div>
+  </div>
+</div></section>
+<section id="sobre"><div class="wrap about">
+  <img src="https://images.unsplash.com/photo-1557925923-cd4648e211a0?q=80&w=800&auto=format&fit=crop" alt="Bolo artesanal sendo servido, foto ilustrativa" loading="lazy">
+  <div>
+    <div class="kick">Sobre</div>
+    <h2>Confeitaria com <em>carinho de família</em></h2>
+    <p>Lorrayne Bernardes transforma massa, chantilly e criatividade em bolos que viram o centro da festa. Cada encomenda é feita individualmente, com atenção aos detalhes do tema escolhido.</p>
+    <div class="pts">
+      <div class="pt">Bolos personalizados por tema, cor e ocasião</div>
+      <div class="pt">Cupcakes de chantilly para festas e lembranças</div>
+      <div class="pt">Atendimento e orçamento direto pelo WhatsApp</div>
+    </div>
+  </div>
+</div></section>
+<section id="contato" style="padding-top:0"><div class="wrap">
+  <div class="cta" id="contact">
+    <i class="ring" style="width:520px;height:520px"></i><i class="ring" style="width:860px;height:860px"></i><i class="ring" style="width:1200px;height:1200px"></i>
+    <div class="kick">Sua encomenda</div>
+    <h2>Vamos confeitar o seu <em>próximo momento?</em></h2>
+    <p>Conte a data, a ocasião e o tema. O orçamento é feito sem compromisso.</p>
+    <a class="btn" href="#" onclick="return false" aria-disabled="true">Pedir orçamento</a>
+    <div class="mock">
+      <div class="waic"><svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.2c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3z"/></svg></div>
+      <div class="mtxt"><b>Botão demonstrativo</b><span>No site final, este botão abre a conversa de WhatsApp da confeiteira com a mensagem de orçamento já pronta.</span></div>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div><b>Lorrayne Bernardes Bolos</b> · Uberlândia/MG</div>
+  <div><a href="https://www.instagram.com/lorraynebernardesbolos/" target="_blank" rel="noopener noreferrer">@lorraynebernardesbolos</a></div>
+  <div class="note"><b>Projeto conceito, não encomendado.</b> Página criada como amostra de design com base em informações públicas do perfil. As fotos são ilustrativas (acervo Unsplash) e seriam substituídas pelas fotos reais dos bolos. Nenhum preço, prazo ou serviço é oferecido aqui.</div>
+</div></footer>
+</body>
+</html>
